@@ -81,7 +81,7 @@
         "custom_liquid_8fkWzA": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "<b><p>✔ 1x Deeply Moisturizing Body Lotion\n<p>✔ 1x Long-Lasting Body Splash\n\n<p>✔ Shea butter, sweet almond oil, and vitamin E</p>\n<p>✔ Body Splash fragrance lasts up to 16 hours\n<p>✔ \nPerfect for fragrance layering</p> <p>✔ Available in Strawberry Candy or Peach Crush</p>\n<p>✔ Leaves skin soft, smooth, and beautifully scented</p>\n</b>"
+            "custom_liquid": "<b><p>✔ 1x Deeply Moisturizing Body Lotion\n<p>✔ 1x Long-Lasting Body Splash\n\n<p>✔ Shea butter, Sweet Almond Oil, and Vitamin E</p>\n<p>✔ Body Splash Fragrance Lasts up to 16 hours\n<p>✔ \nPerfect for Fragrance Layering</p> <p>✔ Available in Strawberry Candy or Peach Crush</p>\n<p>✔ Leaves Skin Soft, Smooth, and Beautifully Scented</p>\n</b>"
           }
         },
         "judge_me_reviews_testimonials_carousel_6zF63e": {
@@ -121,20 +121,20 @@
             "rating_display": "default"
           }
         },
-        "text_NQbYen": {
-          "type": "text",
-          "settings": {
-            "icon": "none",
-            "text": "If you want your skin to actually be soft and your scent to become memorable, this duo was made for you.",
-            "text_style": "subtitle"
-          }
-        },
         "price": {
           "type": "price",
           "settings": {
             "price_size": "medium",
             "show_badges": true,
             "sale_badge_basis": "auto"
+          }
+        },
+        "text_NQbYen": {
+          "type": "text",
+          "settings": {
+            "icon": "none",
+            "text": "If you want your skin to actually be soft and your scent to become memorable, this duo was made for you.",
+            "text_style": "subtitle"
           }
         },
         "popup_eiPziC": {
@@ -188,7 +188,7 @@
           "settings": {
             "icon": "box",
             "heading": "What's Included",
-            "content": "<p>This bundle includes 2 full-sized products:&nbsp;</p><p><strong>Daily Intimate Wash (300ml)</strong>: A gentle pH-balanced cleanser that removes odor and soothes the intimate area, without removing natural oils or moisture from the skin.</p><p><strong>Peach Polish Intimate Mist (50ml)</strong>: A refreshing bikini perfume that keeps you smelling amazing all day long. Five signature scents to choose from.</p>",
+            "content": "<p>This bundle includes 2 full-sized products:&nbsp;</p><ul><li>1x Body Lotion 200 ml (Strawberry Candy or Peach Crush)</li><li>1x Matching Body Splash 150ml (Strawberry Candy or Peach Crush)</li></ul>",
             "page": "",
             "custom_liquid": "",
             "keep_open": false
@@ -199,7 +199,7 @@
           "settings": {
             "icon": "leaf",
             "heading": "Ingredients",
-            "content": "<p>Intimate Wash: Aqua, sodium lauroyl sarcosinate, Betaine, Propylene glycol, Glycerin, D-panthenol, Phenoxyethanol caprylyl glycol, Tea tree extract, fragrance. &nbsp;pH 4-4.5<br/><br/>Intimate Mist: Aqua, Propanediol, PEG 40 hydrogenated castor oil, Fragrance, Panthenol, Phenoxyethanol caprylyl glycol, Allantoin, EDTA. pH 4-4.5</p>",
+            "content": "<p>Body Lotion:&nbsp;<br/>Aqua, Glycerin,&nbsp;<br/>Butyrospermum Parkii (Shea) Butter,&nbsp;<br/>Prunus Amygdalus Dulcis (Sweet&nbsp;<br/>Almond) Oil, Cocos Nucifera&nbsp;<br/>(Coconut) Oil, Parfum, Tocopherol.<br/><br/>Body Splash: Aqua, Parfum, Ethyl Alcohol, Peg-40 Hydrogenated Castor Oil, Glycerine Propylene Glycol (and) Diazolidinyl Urea (and) Iodopropynyl Butylcarbamate.<br/></p>",
             "page": "",
             "custom_liquid": "",
             "keep_open": false
@@ -207,6 +207,7 @@
         },
         "collapsible_tab_GPn4gb": {
           "type": "collapsible_tab",
+          "disabled": true,
           "settings": {
             "icon": "question_mark",
             "heading": "FAQs",
@@ -237,8 +238,8 @@
         "fera_product_reviews_summary_GjwhcP",
         "custom_liquid_8fkWzA",
         "judge_me_reviews_testimonials_carousel_6zF63e",
-        "text_NQbYen",
         "price",
+        "text_NQbYen",
         "popup_eiPziC",
         "text_Dmaznj",
         "variant_picker_4KYeEY",
@@ -336,7 +337,7 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
-        "image": "shopify://shop_images/feminine-hygiene-duo-daily-intimate-wash-bikini-perfume-new-packaging-5914836.png",
+        "image": "shopify://shop_images/make-a-statement-duo-body-splash-hair-perfume-8031172.png",
         "image_position": "center center",
         "layout": "text_first",
         "text_box_position": "middle",
@@ -398,6 +399,7 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "image": "shopify://shop_images/make-a-statement-duo-body-splash-hair-perfume-7565171.png",
         "image_position": "center center",
         "layout": "image_first",
         "text_box_position": "middle",
@@ -569,7 +571,7 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
-        "image": "shopify://shop_images/feminine-hygiene-duo-daily-intimate-wash-bikini-perfume-new-packaging-9616965.png",
+        "image": "shopify://shop_images/the-clean-girl-essentials-kit-booty-bump-free-shaves-and-all-day-freshness-down-there-1660585.png",
         "image_position": "center center",
         "layout": "text_first",
         "text_box_position": "middle",
