@@ -81,7 +81,7 @@
         "custom_liquid_8fkWzA": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "<b><p>✔ No dryness, no irritation\n<p>✔ 24 hours of Freshness </p> <p>✔ Designed to support your natural balance</p>\n<p>✔ \nSafe for sensitive skin & daily use</p>\n<p>✔ Gentle, pH-balanced formula</p>\n<p>✔ Formulated by dermatologists </p>\n</b>"
+            "custom_liquid": "<b><p>✔1x Deeply Moisturizing Body Lotion\n<p>✔1x Long-Lasting Body Splash\n\n<p>✔ Shea butter, sweet almond oil, and vitamin E</p>\n<p>✔Body Splash fragrance lasts up to 16 hours\n<p>✔ \nPerfect for fragrance layering</p> <p>✔ Available in Strawberry Candy or Peach Crush</p>\n<p>✔ Leaves skin soft, smooth, and beautifully scented</p>\n</b>"
           }
         },
         "judge_me_reviews_testimonials_carousel_6zF63e": {
@@ -357,7 +357,6 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
-        "image": "shopify://shop_images/Intimate_Hygiene_Ad_18.png",
         "image_position": "center center",
         "layout": "image_first",
         "text_box_position": "middle",
@@ -367,7 +366,6 @@
         "full_width": false,
         "show_divider": false,
         "image_behavior": "none",
-        "image_mobile": "shopify://shop_images/Intimate_Hygiene_Ad_18.png",
         "mobile_layout": "image_first",
         "mobile_text_alignment": "left",
         "mobile_image_ratio": "auto",
