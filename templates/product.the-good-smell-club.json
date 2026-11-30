@@ -335,7 +335,7 @@
         "text_FxQ6Gm": {
           "type": "text",
           "settings": {
-            "text": "<p>Three products for every step of your bikini care routine, all in one kit at better value than buying them separately.</p>",
+            "text": "<p>Your body care routine, from head to toe and in between. This trio brings together 3 essential products that targets glow & good smell</p>",
             "text_size": "typeset2",
             "secondary_color": false
           }
@@ -344,7 +344,7 @@
           "type": "button",
           "settings": {
             "button_label": "Buy it Now",
-            "button_link": "shopify://products/the-bikini-club-kit",
+            "button_link": "shopify://products/the-good-smell-club-body-lotion-body-splash-bikini-perfume",
             "button_size": "medium",
             "button_style_secondary": false
           }
