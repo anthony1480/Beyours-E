@@ -9,36 +9,36 @@
  */
 {
   "sections": {
-    "scrolling_promotion_G3RbzB": {
+    "scrolling_promotion_HiHhFg": {
       "type": "scrolling-promotion",
       "blocks": {
-        "announcement_Mj7VMK": {
+        "announcement_XVN3hA": {
           "type": "announcement",
           "settings": {
             "icon": "none",
             "icon_size": "medium",
             "custom_icon": "",
-            "text": "unleash your main character energy",
+            "text": "Gentle Intimate Care You Can Trust",
             "text_size": 20,
             "link": ""
           }
         }
       },
       "block_order": [
-        "announcement_Mj7VMK"
+        "announcement_XVN3hA"
       ],
       "name": "t:sections.scrolling-promotion.presets.name",
       "settings": {
         "direction": "left",
         "speed": 1.6,
         "show_divider": false,
-        "use_custom_colors": false,
+        "use_custom_colors": true,
         "colors_icon": "#ffffff",
-        "colors_text": "#1a1b18",
-        "colors_background": "#ffffff",
+        "colors_text": "#ffffff",
+        "colors_background": "#9fded2",
         "gradient_background": "",
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding_top": 24,
+        "padding_bottom": 24
       }
     },
     "empty-space": {
@@ -143,7 +143,7 @@
           "type": "text",
           "settings": {
             "icon": "none",
-            "text": "Ready to upgrade your bikini-care routine? Get all three essentials in one kit. Shop The Bikini Club Kit now.",
+            "text": "Ready to upgrade your body and bikini-care routine? Get all three essentials in one kit. Shop The Good Smell Club now.",
             "text_style": "subtitle"
           }
         },
@@ -198,7 +198,7 @@
           "settings": {
             "icon": "box",
             "heading": "What's Included",
-            "content": "<p>This bundle includes 3 full-sized products:&nbsp;<br/><strong>Peach Polish Booty Scrub (200g):</strong> Ultra finely milled booty & bikini scrub made especially for sensitive skin.</p><p><strong>Daily Intimate Wash (300ml)</strong>: A gentle pH-balanced cleanser that removes odor and soothes the intimate area, without removing natural oils or moisture from the skin.</p><p><strong>Peach Polish Intimate Mist (50ml)</strong>: A refreshing bikini perfume that keeps you smelling amazing all day long. Five signature scents to choose from.</p>",
+            "content": "<p>This bundle includes 3 full-sized products:&nbsp;<br/>1x Strawberry Candy Body Lotion 200ml</p><p>1x Strawberry Candy Body Splash 150ml</p><p>1x Strawberry Candy Bikini Perfume 60ml</p>",
             "page": "",
             "custom_liquid": "",
             "keep_open": false
@@ -209,7 +209,7 @@
           "settings": {
             "icon": "leaf",
             "heading": "Ingredients",
-            "content": "<p>Booty & Bikini Scrub: Sucrose, Aqua, Sodium Chloride, Glycerine,Cocamidopropyl Betaine, Propylene Glycol, Titanium Dioxide, Glyceryl Stearate, Cetyl Alcohol, Stearic Acid, Butyrospermum Parkii, Cocos Nucifera (Coconut) Oil, Vitis Vinifera Seed Oil, Linum Usitatissimum Seed Oil, Phenoxyethanol (and) Caprylyl Glycol, Parfum.<br/><br/>&nbsp;<br/>Intimate Wash: Aqua, sodium lauroyl sarcosinate, Betaine, Propylene glycol, Glycerin, D-panthenol, Phenoxyethanol caprylyl glycol, Tea tree extract, fragrance. &nbsp;pH 4-4.5<br/><br/>Bikini Perfume: Aqua, Propanediol, PEG 40 hydrogenated castor oil, Fragrance, Panthenol, Phenoxyethanol caprylyl glycol, Allantoin, EDTA. pH 4-4.5</p>",
+            "content": "<p>Bikini Perfume: Aqua, Propanediol, PEG 40 hydrogenated castor oil, Fragrance, Panthenol, Phenoxyethanol caprylyl glycol, Allantoin, EDTA. pH 4-4.5<br/><br/>Body Lotion:&nbsp;<br/>Aqua, Glycerin,&nbsp;<br/>Butyrospermum Parkii (Shea) Butter,&nbsp;<br/>Prunus Amygdalus Dulcis (Sweet&nbsp;<br/>Almond) Oil, Cocos Nucifera&nbsp;<br/>(Coconut) Oil, Parfum, Tocopherol.<br/><br/>Body Splash: Aqua, Parfum, Ethyl Alcohol, Peg-40 Hydrogenated Castor Oil, Glycerine Propylene Glycol (and) Diazolidinyl Urea (and) Iodopropynyl Butylcarbamate.<br/></p>",
             "page": "",
             "custom_liquid": "",
             "keep_open": false
@@ -298,7 +298,7 @@
             "icon": "none",
             "icon_size": "medium",
             "custom_icon": "",
-            "text": "Trusted by +10,000 Women",
+            "text": "Trusted by +15,000 Women",
             "text_size": 20,
             "link": ""
           }
@@ -909,7 +909,7 @@
     }
   },
   "order": [
-    "scrolling_promotion_G3RbzB",
+    "scrolling_promotion_HiHhFg",
     "empty-space",
     "main",
     "empty_space_FdGKhA",
