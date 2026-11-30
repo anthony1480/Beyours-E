@@ -86,6 +86,7 @@
         },
         "judge_me_reviews_testimonials_carousel_6zF63e": {
           "type": "shopify://apps/judge-me-reviews/blocks/testimonials_carousel/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "disabled": true,
           "settings": {
             "show_sample_reviews": true,
             "reviews_selection": "product_reviews",
@@ -120,31 +121,20 @@
             "rating_display": "default"
           }
         },
+        "text_NQbYen": {
+          "type": "text",
+          "settings": {
+            "icon": "none",
+            "text": "If you want your skin to actually be soft and your scent to become memorable, this duo was made for you.",
+            "text_style": "subtitle"
+          }
+        },
         "price": {
           "type": "price",
           "settings": {
             "price_size": "medium",
             "show_badges": true,
             "sale_badge_basis": "auto"
-          }
-        },
-        "fera_product_reviews_summary_EGGERJ": {
-          "type": "shopify://apps/fera/blocks/product_reviews_summary/2fbfcfa7-8a04-479f-89a8-0621fa099c51",
-          "settings": {
-            "star_color": "#ffb503",
-            "size": 16,
-            "show_count": true,
-            "show_avg_rating": false,
-            "alignment": "left",
-            "hide_when_no_reviews": true
-          }
-        },
-        "text_NQbYen": {
-          "type": "text",
-          "settings": {
-            "icon": "none",
-            "text": "If you’re tired of discomfort, fading freshness, or feeling self-conscious during the day — this duo was made for you.",
-            "text_style": "subtitle"
           }
         },
         "popup_eiPziC": {
@@ -198,7 +188,7 @@
           "settings": {
             "icon": "box",
             "heading": "What's Included",
-            "content": "<p>This bundle includes 2 full-sized products: </p><p><strong>Daily Intimate Wash (300ml)</strong>: A gentle pH-balanced cleanser that removes odor and soothes the intimate area, without removing natural oils or moisture from the skin.</p><p><strong>Peach Polish Intimate Mist (50ml)</strong>: A refreshing bikini perfume that keeps you smelling amazing all day long. Five signature scents to choose from.</p>",
+            "content": "<p>This bundle includes 2 full-sized products:&nbsp;</p><p><strong>Daily Intimate Wash (300ml)</strong>: A gentle pH-balanced cleanser that removes odor and soothes the intimate area, without removing natural oils or moisture from the skin.</p><p><strong>Peach Polish Intimate Mist (50ml)</strong>: A refreshing bikini perfume that keeps you smelling amazing all day long. Five signature scents to choose from.</p>",
             "page": "",
             "custom_liquid": "",
             "keep_open": false
@@ -247,9 +237,8 @@
         "fera_product_reviews_summary_GjwhcP",
         "custom_liquid_8fkWzA",
         "judge_me_reviews_testimonials_carousel_6zF63e",
-        "price",
-        "fera_product_reviews_summary_EGGERJ",
         "text_NQbYen",
+        "price",
         "popup_eiPziC",
         "text_Dmaznj",
         "variant_picker_4KYeEY",
@@ -327,7 +316,7 @@
         "heading_dJXKF8": {
           "type": "heading",
           "settings": {
-            "heading": "Answering your frequently asked questions...",
+            "heading": "Your skin will make a statement",
             "heading_size": "h2",
             "heading_tag": "h2"
           }
@@ -335,7 +324,7 @@
         "text_KUFYWe": {
           "type": "text",
           "settings": {
-            "text": "<p><strong>Is it safe for sensitive skin?</strong><br/>Yes. The formulas are pH-balanced, hypoallergenic, and made to be gentle on delicate, sensitive skin.<br/><strong><br/>How do I use it?</strong><br/>Use the wash to cleanse externally in the shower. Apply the mist anytime during the day for extra freshness.</p><p><strong>Can I use it daily?</strong><br/>Yes. Both products are designed for everyday use.</p>",
+            "text": "<p>Soft, silky skin meets an irresistible, head-turning scent. The Make a Statement Duo combines our deeply nourishing Body Lotion with our long-lasting Body Splash to keep your skin moisturized and smelling delicious. Choose between playful Strawberry Candy or fruity, exotic Peach Crush, and get ready for compliments that follow you everywhere.</p>",
             "text_size": "typeset2",
             "secondary_color": false
           }
@@ -468,7 +457,7 @@
         "heading_FpC6fd": {
           "type": "heading",
           "settings": {
-            "heading": "Answering your frequently asked questions...",
+            "heading": "2 Steps to get a glowing skin & smell irresistable:",
             "heading_size": "h2",
             "heading_tag": "h2"
           }
@@ -476,7 +465,7 @@
         "text_THKjL4": {
           "type": "text",
           "settings": {
-            "text": "<p><strong>Is the fragrance safe for intimate use?</strong><br/>Yes. It’s alcohol-free, non-irritating, and formulated with low sensitization potential.</p><p><strong>Do I need an intimate mist?</strong><br/>If you want all-day freshness and a light scent made specifically for the external intimate area, yes. Prefer simple? You can use the wash on its own.</p>",
+            "text": "<ol><li>Apply the Body Lotion generously to clean, dry skin, focusing on areas that need extra moisture.</li><li>Allow the lotion to absorb.</li><li>Spray the matching Body Splash onto your body, focusing on pulse points such as your wrists and neck.</li><li>Reapply the Body Splash throughout the day as desired.</li></ol>",
             "text_size": "typeset2",
             "secondary_color": false
           }
@@ -560,7 +549,7 @@
         "heading_6xBajc": {
           "type": "heading",
           "settings": {
-            "heading": "Because Feeling Comfortable Changes Everything",
+            "heading": "Because Feeling Confident Changes Everything",
             "heading_size": "h1",
             "heading_tag": "h2"
           }
@@ -568,7 +557,7 @@
         "text_LgHzUH": {
           "type": "text",
           "settings": {
-            "text": "<p>You shouldn’t have to question how you feel throughout the day.</p><p>No more discomfort and No worrying about freshness.</p><p>This duo offers clean, pH-balanced care that works with your body, not against it.</p><p>The Feminine Hygiene Duo gently cleanses and refreshes, so you feel confident from morning to night.</p>",
+            "text": "<p>Take it up a notch with the <strong>Good Smell Club</strong>! Get the full Strawberry Candy experience with our bestselling trio: Body Lotion, Body Splash, and Bikini Perfume. Because smelling this good from head to toe is even better. 🍓</p>",
             "text_size": "typeset2",
             "secondary_color": false
           }
