@@ -82,7 +82,7 @@
           "settings": {
             "icon": "question_mark",
             "heading": "Usage Instructions",
-            "content": "<p>Apply daily on clean skin as your go-to moisturizer. For the ultimate skincare ritual, use it right after exfoliating with our matching body scrub. Want the scent to linger longer? Finish with a few spritzes of our matching Body Splash.<br/></p>",
+            "content": "<p>Apply daily on clean skin as your go-to moisturizer. Want the scent to linger longer? Finish with a few spritzes of our matching Body Splash.<br/></p>",
             "page": "",
             "custom_liquid": "",
             "keep_open": false
@@ -104,7 +104,7 @@
           "settings": {
             "icon": "heart",
             "heading": "Choose your signature scent:",
-            "content": "<p>🌴 <strong>Coco Sunset</strong> – A rich coconut and vanilla blend that feels like a tropical getaway for your skin.<br/>🍓 <strong>After Dark</strong> – Juicy red berries for a sweet, playful scent that’s perfect for any occasion.<br/>🌙 <strong>Under the Moonlight</strong> – Luxurious white musk to leave your skin soft and smelling divine.</p>",
+            "content": "<p><strong>Strawberry Candy:</strong> Sweet, playful, and irresistibly girly. A fun strawberry candy-inspired scent for those who love smelling delicious.</p><p><strong>Peach Crush:</strong> Fruity, juicy, and exotic. A mouthwatering blend of peach, mango, and passion fruit.</p>",
             "page": "",
             "custom_liquid": "",
             "keep_open": false
@@ -354,7 +354,7 @@
         "subheading_c3XRmH": {
           "type": "subheading",
           "settings": {
-            "subheading": "3 Yummy Scents",
+            "subheading": "2 Yummy Scents",
             "subheading_size": "h5",
             "secondary_color": false
           }
@@ -362,7 +362,7 @@
         "text_4DQrEY": {
           "type": "text",
           "settings": {
-            "text": "<p>Our Body Butter leaves your skin silky-soft, deeply nourished, and wrapped in the irresistible scent of Coco Sunset, Juicy Red Berries, or White Musk — made to turn heads, attract compliments, and boost your confidence.<br/></p>",
+            "text": "<p>Our Body Lotion leaves your skin soft, smooth, and deeply moisturized, while wrapping it in the irresistible scent of Strawberry Candy or Peach Crush. Enriched with shea butter, sweet almond oil, and vitamin E, it's made to keep your skin feeling nourished, smelling delicious, and ready to turn heads and attract compliments.</p>",
             "text_size": "typeset2",
             "secondary_color": false
           }
