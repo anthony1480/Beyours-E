@@ -199,7 +199,7 @@
           "settings": {
             "icon": "leaf",
             "heading": "Ingredients",
-            "content": "<p>Body Lotion:&nbsp;<br/>Aqua, Glycerin,&nbsp;<br/>Butyrospermum Parkii (Shea) Butter,&nbsp;<br/>Prunus Amygdalus Dulcis (Sweet&nbsp;<br/>Almond) Oil, Cocos Nucifera&nbsp;<br/>(Coconut) Oil, Parfum, Tocopherol.<br/><br/>Body Splash: Aqua, Parfum, Ethyl Alcohol, Peg-40 Hydrogenated Castor Oil, Glycerine Propylene Glycol (and) Diazolidinyl Urea (and) Iodopropynyl Butylcarbamate.<br/></p>",
+            "content": "<p>Body Lotion:&nbsp;Aqua, Glycerin,&nbsp;Butyrospermum Parkii (Shea) Butter,&nbsp;Prunus Amygdalus Dulcis (Sweet&nbsp;<br/>Almond) Oil, Cocos Nucifera&nbsp;(Coconut) Oil, Parfum, Tocopherol.<br/><br/>Body Splash: Aqua, Parfum, Ethyl Alcohol, Peg-40 Hydrogenated Castor Oil, Glycerine Propylene Glycol (and) Diazolidinyl Urea (and) Iodopropynyl Butylcarbamate.<br/></p>",
             "page": "",
             "custom_liquid": "",
             "keep_open": false
@@ -563,11 +563,21 @@
             "text_size": "typeset2",
             "secondary_color": false
           }
+        },
+        "button_EERXet": {
+          "type": "button",
+          "settings": {
+            "button_label": "Upgrade to the Good Smell Club",
+            "button_link": "shopify://products/the-good-smell-club-body-lotion-body-splash-bikini-perfume",
+            "button_size": "medium",
+            "button_style_secondary": false
+          }
         }
       },
       "block_order": [
         "heading_6xBajc",
-        "text_LgHzUH"
+        "text_LgHzUH",
+        "button_EERXet"
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
