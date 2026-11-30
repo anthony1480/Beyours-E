@@ -198,7 +198,7 @@
           "settings": {
             "icon": "box",
             "heading": "What's Included",
-            "content": "<p>This bundle includes 3 full-sized products:&nbsp;<br/>1x Strawberry Candy Body Lotion 200ml</p><p>1x Strawberry Candy Body Splash 150ml</p><p>1x Strawberry Candy Bikini Perfume 60ml</p>",
+            "content": "<p>This bundle includes 3 full-sized products:&nbsp;</p><p>1x Strawberry Candy Bikini Perfume 60ml<br/>1x Strawberry Candy Body Lotion 200ml<br/>1x Strawberry Candy Body Splash 150ml<br/></p>",
             "page": "",
             "custom_liquid": "",
             "keep_open": false
@@ -217,6 +217,7 @@
         },
         "collapsible_tab_GPn4gb": {
           "type": "collapsible_tab",
+          "disabled": true,
           "settings": {
             "icon": "question_mark",
             "heading": "FAQs",
