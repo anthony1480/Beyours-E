@@ -223,7 +223,7 @@
         "subheading_c3XRmH": {
           "type": "subheading",
           "settings": {
-            "subheading": "3 Signature Scents",
+            "subheading": "5 Signature Scents",
             "subheading_size": "h5",
             "secondary_color": false
           }
@@ -409,7 +409,7 @@
             "icon": "truck",
             "icon_size": "medium",
             "custom_icon": "",
-            "title": "Express Delivery In Lebanon",
+            "title": "Express Delivery & Shipping",
             "title_size": "h4",
             "text": ""
           }
