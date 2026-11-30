@@ -38,12 +38,10 @@
             "hide_when_no_reviews": true
           }
         },
-        "price": {
-          "type": "price",
+        "custom_liquid_8fkWzA": {
+          "type": "custom_liquid",
           "settings": {
-            "price_size": "medium",
-            "show_badges": true,
-            "sale_badge_basis": "auto"
+            "custom_liquid": "<b><p>✔ Long-lasting fragrance, up to 16 hours</p>\n<p>✔ Five irresistible scent options</p>\n<p>✔ Unique, high-quality fragrances</p>\n<p>✔ Perfect for layering with body lotion or perfume</p>\n<p>✔ Scents that get noticed</p></b>"
           }
         },
         "variant_picker_AwYB6Q": {
@@ -59,10 +57,12 @@
             "size_chart": ""
           }
         },
-        "custom_liquid_8fkWzA": {
-          "type": "custom_liquid",
+        "price": {
+          "type": "price",
           "settings": {
-            "custom_liquid": "<b><p>✅ Long-lasting fragrances that stay with you all day</p>\n<p>✅ Enjoy multiple signature scents without breaking the bank.</p>\n<p>✅ Long-lasting scents to keep you smelling incredible from morning to night.</p></b>"
+            "price_size": "medium",
+            "show_badges": true,
+            "sale_badge_basis": "auto"
           }
         },
         "buy_buttons": {
@@ -86,7 +86,7 @@
           "settings": {
             "icon": "none",
             "heading": "Choose your signature scent:",
-            "content": "<p><br/>🌴 <strong>Coco Sunset</strong> – A tropical coconut and vanilla blend that buffs away dryness for irresistibly soft skin.<br/>🍓 <strong>After Dark</strong> – Sweet red berries for a playful scent that turns your shower into a spa-like escape.<br/>🌙 <strong>Under the Moonlight</strong> – Luxurious white musk that polishes your skin to perfection.<br/><br/></p>",
+            "content": "<p><strong>Strawberry Candy:</strong> Sweet, playful, and girly with a delicious strawberry candy vibe.</p><p><strong>Peach Crush:</strong> Fruity and exotic, with a juicy blend of peach, mango, and passion fruit.</p><p><strong>White Musk:</strong> Clean, powdery, soft, and effortlessly elegant.</p><p><strong>Red Berries:</strong> Sweet, vibrant, and bursting with fruity berry notes.</p><p><strong>Coconut Vanilla:</strong> Warm, creamy, and deliciously tropical.</p><p><strong>Want your scent to last even longer?</strong> Layer it with our Body Lotion or pair it with your favorite perfume for a more lasting fragrance experience.<br/><br/></p>",
             "page": "",
             "custom_liquid": "",
             "keep_open": false
@@ -132,9 +132,9 @@
       "block_order": [
         "title",
         "fera_product_reviews_summary_GjwhcP",
-        "price",
-        "variant_picker_AwYB6Q",
         "custom_liquid_8fkWzA",
+        "variant_picker_AwYB6Q",
+        "price",
         "buy_buttons",
         "collapsible_description_DzHKfx",
         "collapsible_tab_pn6cca",
