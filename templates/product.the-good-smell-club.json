@@ -18,7 +18,7 @@
             "icon": "none",
             "icon_size": "medium",
             "custom_icon": "",
-            "text": "Gentle Intimate Care You Can Trust",
+            "text": "unleash your main character energy",
             "text_size": 20,
             "link": ""
           }
@@ -34,8 +34,8 @@
         "show_divider": false,
         "use_custom_colors": true,
         "colors_icon": "#ffffff",
-        "colors_text": "#ffffff",
-        "colors_background": "#9fded2",
+        "colors_text": "#000000",
+        "colors_background": "#FFFFFF",
         "gradient_background": "",
         "padding_top": 24,
         "padding_bottom": 24
@@ -63,7 +63,7 @@
           "type": "text",
           "settings": {
             "icon": "none",
-            "text": "Your three bikini care essentials, all in one kit.",
+            "text": "Your three body care essentials, all in one kit.",
             "text_style": "body"
           }
         },
@@ -81,7 +81,7 @@
         "custom_liquid_8fkWzA": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "<b><p>✔ 3 essentials for your bikini-care routine\n<p>✔ Exfoliate for smoother-feeling skin </p> <p>✔ Gentle, pH-balanced intimate wash</p>\n<p>✔ \n4 Alcohol-free bikini perfumes to choose from</p>\n<p>✔ Scrub 2–3 times a week, wash & mist daily</p>\n<p>✔ Formulated by dermatologists </p>\n<p>✔Better value when you shop the full kit</p></b>"
+            "custom_liquid": "<b><p>✔ 1x Strawberry Candy Bikini Perfume\n<p>✔ 1x Strawberry Candy Body Lotion </p> <p>✔ 1x Strawberry Candy Body Splash</p>\n<p>✔ Our bestselling fragrance bundle</p>\n<p>✔ \nGentle, pH-balanced, Alcohol-free bikini perfume </p>\n<p>✔ Deep moisture from shea butter, almond oil, and vitamin E</p>\n<p>✔ Better value when you shop the full kit</p></b>"
           }
         },
         "judge_me_reviews_testimonials_carousel_6zF63e": {
@@ -335,7 +335,7 @@
         "text_FxQ6Gm": {
           "type": "text",
           "settings": {
-            "text": "<p>Your body care routine, from head to toe and in between. This trio brings together 3 essential products that targets glow & good smell</p>",
+            "text": "<p>Your body care routine, from head to toe and in between. This trio brings together 3 essential products that targets glow, fragrance and confidence.</p>",
             "text_size": "typeset2",
             "secondary_color": false
           }
@@ -386,7 +386,7 @@
         "heading_P46t3g": {
           "type": "heading",
           "settings": {
-            "heading": "Your bikini area deserves more than a quick wash.",
+            "heading": "For the go-getter who knows what she wants and gets it done!",
             "heading_size": "h2",
             "heading_tag": "h2"
           }
@@ -394,7 +394,7 @@
         "text_HJYYkU": {
           "type": "text",
           "settings": {
-            "text": "<p>Exfoliate with our Booty Scrub to help smooth and soften rough skin, then reach for our pH-balanced Intimate Wash for gentle daily cleansing of your external intimate area.</p><p>Finish with your favorite Bikini Perfume when you're in the mood to smell delicious, whether it's just another day or a special occasion.</p>",
+            "text": "<p>Three essentials. One irresistible scent. The Good Smell Club wraps you in our bestselling Strawberry Candy fragrance with a trio made to moisturize your skin, leave you smelling delicious, and keep the compliments coming. Enjoy silky-soft skin with our nourishing Body Lotion, a long-lasting fragrance with our Body Splash, and the finishing touch with our Bikini Perfume. Your Strawberry Candy obsession starts here.</p>",
             "text_size": "typeset2",
             "secondary_color": false
           }
