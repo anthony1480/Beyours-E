@@ -451,7 +451,7 @@
             "icon_size": "medium",
             "custom_icon": "",
             "text": "More than 15,000+ SUPER SATISFIED costumers",
-            "text_size": 16,
+            "text_size": 18,
             "link": ""
           }
         },
@@ -462,7 +462,7 @@
             "icon_size": "medium",
             "custom_icon": "",
             "text": "Now it's your turn",
-            "text_size": 20,
+            "text_size": 18,
             "link": ""
           }
         }
@@ -496,7 +496,7 @@
             "icon": "truck",
             "icon_size": "medium",
             "custom_icon": "",
-            "title": "Express Delivery In Lebanon",
+            "title": "Express Delivery & Shipping",
             "title_size": "h4",
             "text": ""
           }
