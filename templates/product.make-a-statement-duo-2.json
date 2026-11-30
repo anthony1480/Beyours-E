@@ -310,6 +310,58 @@
         "padding_bottom": 20
       }
     },
+    "image_with_text_zaWGhV": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_FpC6fd": {
+          "type": "heading",
+          "settings": {
+            "heading": "2 Steps to get a glowing skin & smell irresistable:",
+            "heading_size": "h2",
+            "heading_tag": "h2"
+          }
+        },
+        "text_THKjL4": {
+          "type": "text",
+          "settings": {
+            "text": "<ol><li>Apply the Body Lotion generously to clean, dry skin, focusing on areas that need extra moisture.</li><li>Allow the lotion to absorb.</li><li>Spray the matching Body Splash onto your body, focusing on pulse points such as your wrists and neck.</li><li>Reapply the Body Splash throughout the day as desired.</li></ol>",
+            "text_size": "typeset2",
+            "secondary_color": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_FpC6fd",
+        "text_THKjL4"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/feminine-hygiene-duo-daily-intimate-wash-bikini-perfume-new-packaging-5914836.png",
+        "image_position": "center center",
+        "layout": "text_first",
+        "text_box_position": "middle",
+        "text_alignment": "left",
+        "image_ratio": "650px",
+        "enlarge_content": false,
+        "full_width": false,
+        "show_divider": false,
+        "image_behavior": "none",
+        "image_mobile": "shopify://shop_images/feminine-hygiene-duo-daily-intimate-wash-bikini-perfume-new-packaging-5914836.png",
+        "mobile_layout": "image_first",
+        "mobile_text_alignment": "left",
+        "mobile_image_ratio": "auto",
+        "enable_video_looping": false,
+        "video_url": "",
+        "use_custom_colors": false,
+        "colors_button_label": "#ffffff",
+        "colors_button_background": "#1a1b18",
+        "colors_text": "#212326",
+        "colors_background": "#ffffff",
+        "gradient_background": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
     "image_with_text_jah6fq": {
       "type": "image-with-text",
       "blocks": {
@@ -451,58 +503,6 @@
         "padding_bottom": 36
       }
     },
-    "image_with_text_zaWGhV": {
-      "type": "image-with-text",
-      "blocks": {
-        "heading_FpC6fd": {
-          "type": "heading",
-          "settings": {
-            "heading": "2 Steps to get a glowing skin & smell irresistable:",
-            "heading_size": "h2",
-            "heading_tag": "h2"
-          }
-        },
-        "text_THKjL4": {
-          "type": "text",
-          "settings": {
-            "text": "<ol><li>Apply the Body Lotion generously to clean, dry skin, focusing on areas that need extra moisture.</li><li>Allow the lotion to absorb.</li><li>Spray the matching Body Splash onto your body, focusing on pulse points such as your wrists and neck.</li><li>Reapply the Body Splash throughout the day as desired.</li></ol>",
-            "text_size": "typeset2",
-            "secondary_color": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_FpC6fd",
-        "text_THKjL4"
-      ],
-      "name": "t:sections.image-with-text.presets.name",
-      "settings": {
-        "image": "shopify://shop_images/feminine-hygiene-duo-daily-intimate-wash-bikini-perfume-new-packaging-5914836.png",
-        "image_position": "center center",
-        "layout": "text_first",
-        "text_box_position": "middle",
-        "text_alignment": "left",
-        "image_ratio": "650px",
-        "enlarge_content": false,
-        "full_width": false,
-        "show_divider": false,
-        "image_behavior": "none",
-        "image_mobile": "shopify://shop_images/feminine-hygiene-duo-daily-intimate-wash-bikini-perfume-new-packaging-5914836.png",
-        "mobile_layout": "image_first",
-        "mobile_text_alignment": "left",
-        "mobile_image_ratio": "auto",
-        "enable_video_looping": false,
-        "video_url": "",
-        "use_custom_colors": false,
-        "colors_button_label": "#ffffff",
-        "colors_button_background": "#1a1b18",
-        "colors_text": "#212326",
-        "colors_background": "#ffffff",
-        "gradient_background": "",
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
-    },
     "empty_space_UNKhdw": {
       "type": "empty-space",
       "name": "t:sections.empty-space.presets.name",
@@ -571,7 +571,7 @@
       "settings": {
         "image": "shopify://shop_images/feminine-hygiene-duo-daily-intimate-wash-bikini-perfume-new-packaging-9616965.png",
         "image_position": "center center",
-        "layout": "image_first",
+        "layout": "text_first",
         "text_box_position": "middle",
         "text_alignment": "left",
         "image_ratio": "650px",
@@ -794,9 +794,9 @@
     "main",
     "empty_space_FdGKhA",
     "scrolling_promotion_Kceyqp",
+    "image_with_text_zaWGhV",
     "image_with_text_jah6fq",
     "testimonials_txwjJ3",
-    "image_with_text_zaWGhV",
     "empty_space_UNKhdw",
     "scrolling_promotion_erpzW6",
     "image_with_text_GFA3jk",
