@@ -399,7 +399,7 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
-        "image": "shopify://shop_images/make-a-statement-duo-body-splash-hair-perfume-7565171.png",
+        "image": "shopify://shop_images/EF73933C-531E-4A97-8F8B-AA829425EB56.png",
         "image_position": "center center",
         "layout": "image_first",
         "text_box_position": "middle",
@@ -409,6 +409,7 @@
         "full_width": false,
         "show_divider": false,
         "image_behavior": "none",
+        "image_mobile": "shopify://shop_images/EF73933C-531E-4A97-8F8B-AA829425EB56.png",
         "mobile_layout": "image_first",
         "mobile_text_alignment": "left",
         "mobile_image_ratio": "auto",
