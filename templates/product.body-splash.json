@@ -243,7 +243,6 @@
         "text_4DQrEY"
       ],
       "settings": {
-        "image": "shopify://shop_images/F70E9F87-815E-4C28-A626-56A59B5FBD4D.png",
         "image_position": "center center",
         "layout": "text_first",
         "text_box_position": "middle",
@@ -253,7 +252,6 @@
         "full_width": false,
         "show_divider": false,
         "image_behavior": "none",
-        "image_mobile": "shopify://shop_images/F70E9F87-815E-4C28-A626-56A59B5FBD4D.png",
         "mobile_layout": "image_first",
         "mobile_text_alignment": "left",
         "mobile_image_ratio": "adapt",
@@ -339,7 +337,7 @@
         "text_pMEzbX"
       ],
       "settings": {
-        "image": "shopify://shop_images/EF73933C-531E-4A97-8F8B-AA829425EB56.png",
+        "image": "shopify://shop_images/skin-smoother-body-splash-long-lasting-150ml-9274355.png",
         "image_2": "shopify://shop_images/body-splash-150ml-6863444.png",
         "image_3": "shopify://shop_images/make-a-statement-duo-body-splash-hair-perfume-1110816.jpg",
         "image_4": "shopify://shop_images/make-a-statement-duo-body-splash-hair-perfume-8031172.png",
