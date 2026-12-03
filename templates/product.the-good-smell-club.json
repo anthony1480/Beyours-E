@@ -345,7 +345,7 @@
           "type": "button",
           "settings": {
             "button_label": "Buy it Now",
-            "button_link": "shopify://products/the-good-smell-club-body-lotion-body-splash-bikini-perfume",
+            "button_link": "shopify://products/the-good-smell-club",
             "button_size": "medium",
             "button_style_secondary": false
           }
