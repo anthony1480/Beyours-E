@@ -425,6 +425,10 @@
         "text_pMEzbX"
       ],
       "settings": {
+        "image": "shopify://shop_images/skin-smoother-hand-body-lotion-deep-moisture-delicious-scents-4171817.png",
+        "image_2": "shopify://shop_images/skin-smoother-body-splash-long-lasting-150ml-9274355.png",
+        "image_3": "shopify://shop_images/the-good-smell-club-bikini-perfume-body-lotion-body-splash-4336470.png",
+        "image_4": "shopify://shop_images/the-good-smell-club-bikini-perfume-body-lotion-body-splash-3965099.png",
         "image_ratio": "portrait",
         "image_position": "center center",
         "layout": "image_first",
