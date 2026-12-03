@@ -384,6 +384,7 @@
         "full_width": false,
         "show_divider": false,
         "image_behavior": "none",
+        "image_mobile": "shopify://shop_images/the-good-smell-club-bikini-perfume-body-lotion-body-splash-3965099.png",
         "mobile_layout": "image_first",
         "mobile_text_alignment": "left",
         "mobile_image_ratio": "adapt",
@@ -413,7 +414,7 @@
         "text_pMEzbX": {
           "type": "text",
           "settings": {
-            "text": "<p>You haven’t experienced softness until you’ve tried the rich buttery feel and dreamy scent of these three delicious creams. The only bad review we’ve ever gotten? That they’re not edible :)<br/></p>",
+            "text": "<p>You haven’t experienced softness until you’ve tried the rich buttery feel and dreamy scent of these two delicious lotions. The only bad review we’ve ever gotten? That they’re not edible :)<br/></p>",
             "text_size": "typeset2",
             "secondary_color": false
           }
