@@ -17,10 +17,10 @@
         "announcement_eGirXX": {
           "type": "announcement",
           "settings": {
-            "text": "BLACK FRIDAY EXCLUSIVE BUNDLES",
+            "text": "CHRISTMAS COLLECTION",
             "text_on_mobile": "",
             "text_size": 15,
-            "link": "shopify://collections/black-friday-exclusives"
+            "link": "shopify://collections/christmas-gift-guide"
           }
         },
         "announcement-bar-0": {
